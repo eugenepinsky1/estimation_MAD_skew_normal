@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+cache_*.pkl
+output/
+results/*.png
+results/raw/*.lock

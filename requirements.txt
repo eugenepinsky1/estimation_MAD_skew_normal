@@ -1,0 +1,6 @@
+# Versions used for all results in the revised manuscript
+numpy==2.5.3
+scipy==1.18.1
+pandas
+matplotlib==3.11.2
+sympy  # only for c0_derivation.py

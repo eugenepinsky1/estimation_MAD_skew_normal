@@ -5,9 +5,14 @@ Code, data and simulation output for
 > E. Pinsky, *Robust Estimation of the Skew-Normal Distribution from Mean Absolute
 > Deviations about the Quartiles*, *Mathematics* (MDPI), revised version, 2026.
 
-This is **release v2.0** (first revision). It replaces v1.0, which contained only
-figure scripts. Every number, table and figure of the revised manuscript is
-produced by the code below.
+This is **release v2.1** (second revision). It contains everything in v2.0 and adds
+four scripts for the second revision: `th_mono3.py` (closed-form derivative of the
+winsorized shape function and its monotonicity check on the whole interval,
+Proposition 2(c),(d)), `mdpde_init.py` (starting values of the MDPDE, Section 7.4,
+Table 12), `cov2.py` (interval lengths and unbounded intervals, Table S3) and
+`mk_r2tables.py` (writes Tables 12 and S3). Their results are in
+`results/r2_*.json`. Tables 6, 19 and A1-A5 of the first revision are now
+Tables S1, S2 and S4-S8 of the Supplementary Materials.
 
 ## Estimators
 

@@ -16,3 +16,8 @@ python3 analyze.py                                          # configuration-leve
 python3 mk_tables.py
 python3 mk_simtables.py t_main t_weak t_boundary t_paired t_app t_ovl t_mis t_cov t_plug t_ais t_shapes fig_eps fig_dist fig_ais fig_cov
 python3 figs.py if bias sign c
+# Second revision (v2.1)
+python3 th_mono3.py                                         # Proposition 2(c),(d): closed-form derivative of the winsorized shape function
+python3 mdpde_init.py                                       # Section 7.4: starting values of the MDPDE
+python3 cov2.py                                             # Table S3: interval lengths and unbounded intervals
+python3 mk_r2tables.py                                      # Tables 12 and S3
